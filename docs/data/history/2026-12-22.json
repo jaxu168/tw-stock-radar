@@ -1,0 +1,149 @@
+{
+    "date":  "2026-12-22",
+    "updatedAt":  "2026-12-22T14:59:23.2614604+08:00",
+    "themes":  [
+                   {
+                       "id":  "defense",
+                       "sentimentScore":  61.2,
+                       "momentumScore":  84.8,
+                       "mentions":  4,
+                       "totalScore":  64.6,
+                       "name":  "軍工",
+                       "buzzScore":  46,
+                       "avgRet5d":  10.64,
+                       "stage":  "悄悄升溫"
+                   },
+                   {
+                       "id":  "satellite",
+                       "sentimentScore":  50,
+                       "momentumScore":  67.3,
+                       "mentions":  4,
+                       "totalScore":  55.3,
+                       "name":  "低軌衛星",
+                       "buzzScore":  46,
+                       "avgRet5d":  15.48,
+                       "stage":  "悄悄升溫"
+                   },
+                   {
+                       "id":  "cpo",
+                       "sentimentScore":  65,
+                       "momentumScore":  61.4,
+                       "mentions":  3,
+                       "totalScore":  52.4,
+                       "name":  "矽光子 / CPO",
+                       "buzzScore":  37,
+                       "avgRet5d":  17.93,
+                       "stage":  "悄悄升溫"
+                   },
+                   {
+                       "id":  "power",
+                       "sentimentScore":  50,
+                       "momentumScore":  85.2,
+                       "mentions":  1,
+                       "totalScore":  51.7,
+                       "name":  "重電 / 綠能",
+                       "buzzScore":  19,
+                       "avgRet5d":  13.09,
+                       "stage":  "悄悄升溫"
+                   },
+                   {
+                       "id":  "shipping",
+                       "sentimentScore":  50,
+                       "momentumScore":  73.1,
+                       "mentions":  1,
+                       "totalScore":  46.8,
+                       "name":  "航運",
+                       "buzzScore":  19,
+                       "avgRet5d":  5.79,
+                       "stage":  "悄悄升溫"
+                   },
+                   {
+                       "id":  "biotech",
+                       "sentimentScore":  50,
+                       "momentumScore":  84.1,
+                       "mentions":  0,
+                       "totalScore":  46.8,
+                       "name":  "生技醫療",
+                       "buzzScore":  8,
+                       "avgRet5d":  18.47,
+                       "stage":  "悄悄升溫"
+                   },
+                   {
+                       "id":  "robotics",
+                       "sentimentScore":  62.9,
+                       "momentumScore":  100,
+                       "mentions":  7,
+                       "totalScore":  81.8,
+                       "name":  "機器人",
+                       "buzzScore":  73,
+                       "avgRet5d":  32.26,
+                       "stage":  "主升發燒"
+                   },
+                   {
+                       "id":  "cybersecurity",
+                       "sentimentScore":  45.7,
+                       "momentumScore":  68.2,
+                       "mentions":  21,
+                       "totalScore":  66.4,
+                       "name":  "資安",
+                       "buzzScore":  75,
+                       "avgRet5d":  4.57,
+                       "stage":  "主升發燒"
+                   },
+                   {
+                       "id":  "ai-server",
+                       "sentimentScore":  50,
+                       "momentumScore":  74.6,
+                       "mentions":  6,
+                       "totalScore":  65.4,
+                       "name":  "AI 伺服器",
+                       "buzzScore":  64,
+                       "avgRet5d":  10.97,
+                       "stage":  "主升發燒"
+                   },
+                   {
+                       "id":  "memory",
+                       "sentimentScore":  38.8,
+                       "momentumScore":  51.8,
+                       "mentions":  12,
+                       "totalScore":  58.5,
+                       "name":  "記憶體",
+                       "buzzScore":  75,
+                       "avgRet5d":  13.28,
+                       "stage":  "冷門潛伏"
+                   },
+                   {
+                       "id":  "semiconductor",
+                       "sentimentScore":  63.5,
+                       "momentumScore":  30.1,
+                       "mentions":  10,
+                       "totalScore":  54.7,
+                       "name":  "半導體 / CoWoS",
+                       "buzzScore":  75,
+                       "avgRet5d":  5.98,
+                       "stage":  "高檔分歧"
+                   },
+                   {
+                       "id":  "finance",
+                       "sentimentScore":  95,
+                       "momentumScore":  29.2,
+                       "mentions":  1,
+                       "totalScore":  38.3,
+                       "name":  "金融高股息",
+                       "buzzScore":  19,
+                       "avgRet5d":  1.05,
+                       "stage":  "冷門潛伏"
+                   },
+                   {
+                       "id":  "thermal",
+                       "sentimentScore":  50,
+                       "momentumScore":  41.4,
+                       "mentions":  0,
+                       "totalScore":  29.8,
+                       "name":  "散熱",
+                       "buzzScore":  8,
+                       "avgRet5d":  6.83,
+                       "stage":  "冷門潛伏"
+                   }
+               ]
+}

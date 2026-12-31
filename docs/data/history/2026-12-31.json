@@ -1,17 +1,50 @@
 {
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T07:55:19.881782+08:00",
+  "updatedAt": "2026-12-31T16:24:39.908972+08:00",
   "themes": [
     {
-      "id": "robotics",
-      "name": "機器人",
+      "id": "cybersecurity",
+      "name": "資安",
       "stage": "悄悄升溫",
-      "totalScore": 64.4,
+      "totalScore": 68.3,
+      "buzzScore": 79.4,
+      "momentumScore": 68.2,
+      "sentimentScore": 46.4,
+      "mentions": 37,
+      "avgRet5d": 4.57
+    },
+    {
+      "id": "satellite",
+      "name": "低軌衛星",
+      "stage": "悄悄升溫",
+      "totalScore": 55.6,
+      "buzzScore": 39.2,
+      "momentumScore": 67.3,
+      "sentimentScore": 65.0,
+      "mentions": 3,
+      "avgRet5d": 15.47
+    },
+    {
+      "id": "ai-server",
+      "name": "AI 伺服器",
+      "stage": "悄悄升溫",
+      "totalScore": 54.2,
       "buzzScore": 36.0,
-      "momentumScore": 100.0,
+      "momentumScore": 74.6,
       "sentimentScore": 50.0,
       "mentions": 4,
-      "avgRet5d": 32.27
+      "avgRet5d": 10.97
+    },
+    {
+      "id": "cpo",
+      "name": "矽光子 / CPO",
+      "stage": "悄悄升溫",
+      "totalScore": 50.6,
+      "buzzScore": 32.6,
+      "momentumScore": 61.4,
+      "sentimentScore": 65.0,
+      "mentions": 3,
+      "avgRet5d": 17.93
     },
     {
       "id": "power",
@@ -25,25 +58,14 @@
       "avgRet5d": 13.09
     },
     {
-      "id": "shipping",
-      "name": "航運",
-      "stage": "悄悄升溫",
-      "totalScore": 48.3,
-      "buzzScore": 22.6,
-      "momentumScore": 73.1,
-      "sentimentScore": 50.0,
-      "mentions": 1,
-      "avgRet5d": 5.79
-    },
-    {
       "id": "defense",
       "name": "軍工",
       "stage": "悄悄升溫",
-      "totalScore": 43.9,
-      "buzzScore": 0.0,
+      "totalScore": 47.5,
+      "buzzScore": 9.0,
       "momentumScore": 84.8,
       "sentimentScore": 50.0,
-      "mentions": 0,
+      "mentions": 1,
       "avgRet5d": 10.64
     },
     {
@@ -58,91 +80,69 @@
       "avgRet5d": 18.47
     },
     {
-      "id": "cpo",
-      "name": "矽光子 / CPO",
+      "id": "shipping",
+      "name": "航運",
       "stage": "悄悄升溫",
-      "totalScore": 34.6,
+      "totalScore": 39.2,
       "buzzScore": 0.0,
-      "momentumScore": 61.4,
+      "momentumScore": 73.1,
       "sentimentScore": 50.0,
       "mentions": 0,
-      "avgRet5d": 17.93
+      "avgRet5d": 5.79
     },
     {
-      "id": "satellite",
-      "name": "低軌衛星",
+      "id": "robotics",
+      "name": "機器人",
       "stage": "主升發燒",
-      "totalScore": 75.8,
-      "buzzScore": 100.0,
-      "momentumScore": 67.3,
-      "sentimentScore": 44.4,
-      "mentions": 8,
-      "avgRet5d": 15.47
-    },
-    {
-      "id": "ai-server",
-      "name": "AI 伺服器",
-      "stage": "主升發燒",
-      "totalScore": 62.4,
-      "buzzScore": 56.4,
-      "momentumScore": 74.6,
-      "sentimentScore": 50.0,
-      "mentions": 6,
-      "avgRet5d": 10.97
-    },
-    {
-      "id": "cybersecurity",
-      "name": "資安",
-      "stage": "主升發燒",
-      "totalScore": 61.6,
-      "buzzScore": 65.0,
-      "momentumScore": 68.2,
-      "sentimentScore": 41.4,
-      "mentions": 21,
-      "avgRet5d": 4.57
-    },
-    {
-      "id": "semiconductor",
-      "name": "半導體 / CoWoS",
-      "stage": "高檔分歧",
-      "totalScore": 54.3,
-      "buzzScore": 78.0,
-      "momentumScore": 30.1,
-      "sentimentScore": 55.3,
-      "mentions": 17,
-      "avgRet5d": 5.98
+      "totalScore": 76.5,
+      "buzzScore": 63.0,
+      "momentumScore": 100.0,
+      "sentimentScore": 56.4,
+      "mentions": 7,
+      "avgRet5d": 32.27
     },
     {
       "id": "memory",
       "name": "記憶體",
       "stage": "冷門潛伏",
-      "totalScore": 37.9,
-      "buzzScore": 18.0,
+      "totalScore": 54.6,
+      "buzzScore": 63.0,
       "momentumScore": 51.8,
-      "sentimentScore": 50.0,
-      "mentions": 2,
+      "sentimentScore": 43.6,
+      "mentions": 7,
       "avgRet5d": 13.28
     },
     {
       "id": "finance",
       "name": "金融高股息",
-      "stage": "冷門潛伏",
-      "totalScore": 28.9,
-      "buzzScore": 18.0,
+      "stage": "高檔分歧",
+      "totalScore": 50.2,
+      "buzzScore": 71.2,
       "momentumScore": 29.2,
       "sentimentScore": 50.0,
-      "mentions": 2,
+      "mentions": 5,
       "avgRet5d": 1.05
+    },
+    {
+      "id": "semiconductor",
+      "name": "半導體 / CoWoS",
+      "stage": "高檔分歧",
+      "totalScore": 46.0,
+      "buzzScore": 65.0,
+      "momentumScore": 30.1,
+      "sentimentScore": 40.0,
+      "mentions": 9,
+      "avgRet5d": 5.98
     },
     {
       "id": "thermal",
       "name": "散熱",
       "stage": "冷門潛伏",
-      "totalScore": 26.6,
-      "buzzScore": 0.0,
+      "totalScore": 33.8,
+      "buzzScore": 18.1,
       "momentumScore": 41.5,
       "sentimentScore": 50.0,
-      "mentions": 0,
+      "mentions": 1,
       "avgRet5d": 6.83
     }
   ]
